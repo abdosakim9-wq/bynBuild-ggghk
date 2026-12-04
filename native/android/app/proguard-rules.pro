@@ -1,0 +1,4 @@
+-keep class com.wireguard.** { *; }
+-dontwarn com.wireguard.**
+-dontwarn javax.annotation.**
+-dontwarn com.google.errorprone.annotations.**
